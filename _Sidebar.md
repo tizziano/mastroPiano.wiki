@@ -1,4 +1,4 @@
-* [dettaglio](https://github.com/tizziano/mastroPiano/wiki/mastroPiano-wiki/#in-dettaglio)
-* [due](https://github.com/tizziano/mastroPiano/wiki/mastroPiano-wiki/#due)
+* [dettaglio](#in-dettaglio)
+* [due](#due)
 * [tre](#tre)
 * quattro
