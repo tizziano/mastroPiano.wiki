@@ -1,4 +1,4 @@
-Welcome to the mastroPiano wiki!
+In dettaglio
 
 ![immagine](xxx)
 
